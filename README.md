@@ -51,7 +51,29 @@ Raid Command turns that into software.
 
 ## Screenshots
 
-> _TODO — add screenshots of the live show view, label configuration, and history/search._
+### Live show — event capture and label queue
+
+![Raid Command during a live show: the operations sidebar shows capture status, recent labels with per-label print state, and username tracking.](raidliveshow.png)
+
+The right-hand panel is the application; the browser behind it is the marketplace stream, blurred here to protect buyer and seller identities. Visible in the sidebar: capture health (`367 frames · 10 events · 23 dup` — duplicate events caught and discarded before they reach assignment logic), the paused-printing state with events still tracked and buyer numbers still assigned, per-label print status including `Skipped, repeat buyer`, and manual reprint by username.
+
+### Printing configuration
+
+![Settings panel showing printer selection, print mode, label size, orientation, per-label text weight and size, PDF test mode, and notification toggles.](raidsettings.png)
+
+Printer routing, print mode, label size and orientation, independent text weight and size for buyer and item labels, and a PDF test mode that runs the full pipeline without a physical printer.
+
+### Show report
+
+![Live show report with stat tiles for viewers, buyers, auctions, giveaways, purchases, failed payments, revenue and average sale, above a stream timeline chart.](raidshowreport.png)
+
+Live per-show reporting — buyers, auctions, giveaways, purchases, failed payments, revenue and average sale, over a timeline of viewers and revenue. Seller identifiers are redacted.
+
+### Show history
+
+![Show history: a searchable list of past shows on the left, with per-show events, buyers, label history, print history and chat on the right.](raidshowhistory.png)
+
+Every show is queryable after the fact — events, buyers, label history, print history and chat, with CSV export. Counters distinguish `PAYMENT FAILED` from `PRINT FAILED`, because they are different problems with different fixes. Seller and buyer identifiers are redacted.
 
 ---
 
